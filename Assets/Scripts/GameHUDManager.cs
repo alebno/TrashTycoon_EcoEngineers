@@ -22,7 +22,15 @@ public class GameHUDManager : MonoBehaviour
     private void Start()
     {
         UpdateHUD();
-        if (missionCompletePanel != null) missionCompletePanel.SetActive(false);
+
+        if (missionCompletePanel != null) 
+            missionCompletePanel.SetActive(false);
+        
+        // Poner la musica del nivel suave
+        if (AudioManager.Instance != null && AudioManager.Instance.levelMusic != null)
+        {
+            AudioManager.Instance.PlayMusic(AudioManager.Instance.levelMusic);
+        }
     }
 
     public void AddCollectible(int amount)
@@ -30,9 +38,20 @@ public class GameHUDManager : MonoBehaviour
         currentCollected += amount;
         UpdateHUD();
 
+        // Cuando llega a 5 o mas:
         if (currentCollected >= totalRequired)
         {
-            if (missionCompletePanel != null) missionCompletePanel.SetActive(true);
+            // 1. Disparar el sonido de victoria
+            if (AudioManager.Instance != null && AudioManager.Instance.missionCompleteClip != null)
+            {
+                AudioManager.Instance.PlaySfx(AudioManager.Instance.missionCompleteClip);
+            }
+
+            // 2. Encender el cartel de mision cumplida
+            if (missionCompletePanel != null) 
+            {
+                missionCompletePanel.SetActive(true);
+            }
         }
     }
 

@@ -41,8 +41,14 @@ public class PlayerController : MonoBehaviour
             isGrounded = Physics2D.OverlapCircle(groundCheck.position, checkRadius, groundLayer);
             if (Input.GetButtonDown("Jump") && isGrounded)
             {
+                if (AudioManager.Instance != null)
+{
+    AudioManager.Instance.PlaySfx(AudioManager.Instance.jumpClip);
+}
                 rb.linearVelocity = new Vector2(rb.linearVelocity.x, jumpForce);
             }
+
+            
         }
 
         // 4. Activar la animacion de caminar si se mueve

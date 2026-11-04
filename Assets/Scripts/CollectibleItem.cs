@@ -6,16 +6,24 @@ public class CollectibleItem : MonoBehaviour
     [SerializeField] private int itemValue = 1;
     private bool isCollected = false;
 
-    private void OnTriggerEnter2D(Collider2D collision)
+private void OnTriggerEnter2D(Collider2D collision)
+{
+    if (collision.CompareTag("Player") && !isCollected)
     {
-        if (collision.CompareTag("Player") && !isCollected)
+        isCollected = true;
+        
+        // Disparar sonido de recoleccion
+        if (AudioManager.Instance != null)
         {
-            isCollected = true;
-            if (GameHUDManager.Instance != null)
-            {
-                GameHUDManager.Instance.AddCollectible(itemValue);
-            }
-            Destroy(gameObject);
+            AudioManager.Instance.PlaySfx(AudioManager.Instance.collectClip);
         }
+
+        if (GameHUDManager.Instance != null)
+        {
+            GameHUDManager.Instance.AddCollectible(itemValue);
+        }
+        Destroy(gameObject);
     }
+}
+
 }
