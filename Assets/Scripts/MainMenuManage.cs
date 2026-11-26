@@ -3,45 +3,66 @@ using UnityEngine.SceneManagement;
 
 public class MainMenuManager : MonoBehaviour
 {
+    public static bool openCreditsOnLoad = false;
+
     [Header("Paneles de Interfaz")]
     [SerializeField] private GameObject creditsPanel;
+    [SerializeField] private GameObject instructionsPanel;
+    [SerializeField] private GameObject darkBackground;
 
-    // Carga la escena del juego ("GameScene")
+    private void Start()
+    {
+        if (creditsPanel != null) creditsPanel.SetActive(false);
+        if (instructionsPanel != null) instructionsPanel.SetActive(false);
+        if (darkBackground != null) darkBackground.SetActive(false);
+
+        if (AudioManager.Instance != null && AudioManager.Instance.menuMusic != null)
+        {
+            AudioManager.Instance.PlayMusic(AudioManager.Instance.menuMusic);
+        }
+
+        if (openCreditsOnLoad)
+        {
+            openCreditsOnLoad = false;
+            if (creditsPanel != null) creditsPanel.SetActive(true);
+            if (darkBackground != null) darkBackground.SetActive(true);
+        }
+    }
+
     public void PlayGame()
     {
         PlayButtonClick();
         SceneManager.LoadScene("GameScene");
     }
 
-    private void Start()
-    {
-        if (AudioManager.Instance != null && AudioManager.Instance.menuMusic != null)
-        {
-            AudioManager.Instance.PlayMusic(AudioManager.Instance.menuMusic);
-        }
-    }
-
-    // Muestra el panel con la informacion pedagogica y creditos
     public void OpenCredits()
     {
         PlayButtonClick();
-        if (creditsPanel != null)
-        {
-            creditsPanel.SetActive(true);
-        }
+        if (creditsPanel != null) creditsPanel.SetActive(true);
+        if (darkBackground != null) darkBackground.SetActive(true);
     }
 
-    // Oculta el panel de creditos
     public void CloseCredits()
     {
         PlayButtonClick();
-        if (creditsPanel != null)
-        {
-            creditsPanel.SetActive(false);
-        }
+        if (creditsPanel != null) creditsPanel.SetActive(false);
+        if (darkBackground != null) darkBackground.SetActive(false);
     }
 
-    // Cierra la aplicacion (funciona en el juego compilado y en el editor)
+    public void OpenInstructions()
+    {
+        PlayButtonClick();
+        if (instructionsPanel != null) instructionsPanel.SetActive(true);
+        if (darkBackground != null) darkBackground.SetActive(true);
+    }
+
+    public void CloseInstructions()
+    {
+        PlayButtonClick();
+        if (instructionsPanel != null) instructionsPanel.SetActive(false);
+        if (darkBackground != null) darkBackground.SetActive(false);
+    }
+
     public void QuitGame()
     {
         PlayButtonClick();
@@ -52,12 +73,11 @@ public class MainMenuManager : MonoBehaviour
         #endif
     }
 
-    // Metodo de ayuda para el sonido
-private void PlayButtonClick()
-{
-    if (AudioManager.Instance != null && AudioManager.Instance.clickClip != null)
+    private void PlayButtonClick()
     {
-        AudioManager.Instance.PlaySfx(AudioManager.Instance.clickClip);
+        if (AudioManager.Instance != null && AudioManager.Instance.clickClip != null)
+        {
+            AudioManager.Instance.PlaySfx(AudioManager.Instance.clickClip);
+        }
     }
-}
 }

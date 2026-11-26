@@ -1,19 +1,22 @@
 using UnityEngine;
-using TMPro;
+using UnityEngine.UI;
 
 public class InteractableObject : MonoBehaviour
 {
-    [Header("Aviso Flotante")]
-    [SerializeField] private GameObject promptFloatingText; // Tecla E
+    public enum InfoType { Ninguno, Cartel, Canecas }
 
-    [Header("Contenido Educativo")]
+    [Header("Tipo de Objeto (Para el Objetivo HUD)")]
+    [SerializeField] private InfoType objectType = InfoType.Ninguno;
+
+    [Header("Aviso Flotante")]
+    [SerializeField] private GameObject promptFloatingText;
+
+    [Header("Panel e Imagen Informativa")]
     [SerializeField] private GameObject infoDisplayPanel;
-    [SerializeField] private TMP_Text infoTextComponent;
-    [TextArea(3, 6)]
-    [SerializeField] private string educationalContent = "Dato ambiental...";
+    [SerializeField] private Image infoPanelImage;
+    [SerializeField] private Sprite infoSprite;
 
     private bool isPlayerNearby = false;
-    private bool isPanelOpen = false;
 
     private void Start()
     {
@@ -25,16 +28,29 @@ public class InteractableObject : MonoBehaviour
     {
         if (isPlayerNearby && Input.GetKeyDown(KeyCode.E))
         {
-            ToggleInteraction();
+            if (infoDisplayPanel != null && infoDisplayPanel.activeSelf) ClosePanel();
+            else OpenPanel();
         }
     }
 
-    private void ToggleInteraction()
+    public void OpenPanel()
     {
-        isPanelOpen = !isPanelOpen;
-        if (infoDisplayPanel != null) infoDisplayPanel.SetActive(isPanelOpen);
-        if (infoTextComponent != null) infoTextComponent.text = educationalContent;
-        if (promptFloatingText != null) promptFloatingText.SetActive(!isPanelOpen);
+        if (infoPanelImage != null && infoSprite != null) infoPanelImage.sprite = infoSprite;
+        if (infoDisplayPanel != null) infoDisplayPanel.SetActive(true);
+        if (promptFloatingText != null) promptFloatingText.SetActive(false);
+
+        if (GameHUDManager.Instance != null)
+        {
+            GameHUDManager.Instance.SetDarkBackground(true);
+            GameHUDManager.Instance.MarkInfoRead(objectType);
+        }
+    }
+
+    public void ClosePanel()
+    {
+        if (infoDisplayPanel != null) infoDisplayPanel.SetActive(false);
+        if (GameHUDManager.Instance != null) GameHUDManager.Instance.SetDarkBackground(false);
+        if (promptFloatingText != null && isPlayerNearby) promptFloatingText.SetActive(true);
     }
 
     private void OnTriggerEnter2D(Collider2D other)
@@ -42,7 +58,7 @@ public class InteractableObject : MonoBehaviour
         if (other.CompareTag("Player"))
         {
             isPlayerNearby = true;
-            if (promptFloatingText != null && !isPanelOpen)
+            if (promptFloatingText != null && (infoDisplayPanel == null || !infoDisplayPanel.activeSelf))
                 promptFloatingText.SetActive(true);
         }
     }
@@ -52,9 +68,9 @@ public class InteractableObject : MonoBehaviour
         if (other.CompareTag("Player"))
         {
             isPlayerNearby = false;
-            isPanelOpen = false;
             if (promptFloatingText != null) promptFloatingText.SetActive(false);
             if (infoDisplayPanel != null) infoDisplayPanel.SetActive(false);
+            if (GameHUDManager.Instance != null) GameHUDManager.Instance.SetDarkBackground(false);
         }
     }
 }

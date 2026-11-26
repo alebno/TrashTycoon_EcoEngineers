@@ -1,0 +1,391 @@
+fileFormatVersion: 2
+guid: 423c5a0aa5773c0439168bded1f9c180
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6384503276925922313
+    second: Iconos pixelados de reciclaje y residuos_0
+  - first:
+      213: -1496746010826804507
+    second: Iconos pixelados de reciclaje y residuos_1
+  - first:
+      213: 6944832963304735569
+    second: Iconos pixelados de reciclaje y residuos_2
+  - first:
+      213: 1712634862695938928
+    second: Iconos pixelados de reciclaje y residuos_3
+  - first:
+      213: 6826757716944766301
+    second: Iconos pixelados de reciclaje y residuos_4
+  - first:
+      213: -3829536001300537247
+    second: Iconos pixelados de reciclaje y residuos_5
+  - first:
+      213: 3420898481690315406
+    second: Iconos pixelados de reciclaje y residuos_6
+  - first:
+      213: -98506200239205767
+    second: Iconos pixelados de reciclaje y residuos_7
+  - first:
+      213: 523386263924450455
+    second: Iconos pixelados de reciclaje y residuos_8
+  - first:
+      213: 5975636318198407518
+    second: Iconos pixelados de reciclaje y residuos_9
+  - first:
+      213: -2979324732114523734
+    second: Iconos pixelados de reciclaje y residuos_10
+  - first:
+      213: -697324788349556050
+    second: Iconos pixelados de reciclaje y residuos_11
+  - first:
+      213: 4546905600227052742
+    second: Iconos pixelados de reciclaje y residuos_12
+  - first:
+      213: -1424582228280551737
+    second: Iconos pixelados de reciclaje y residuos_13
+  - first:
+      213: 6092883505583376608
+    second: Iconos pixelados de reciclaje y residuos_14
+  - first:
+      213: 4736507476445372863
+    second: Iconos pixelados de reciclaje y residuos_15
+  - first:
+      213: -879578155212624979
+    second: Iconos pixelados de reciclaje y residuos_16
+  - first:
+      213: -753695875978499651
+    second: Iconos pixelados de reciclaje y residuos_17
+  - first:
+      213: -4542433313025324074
+    second: Iconos pixelados de reciclaje y residuos_18
+  - first:
+      213: 6586199699365169447
+    second: Iconos pixelados de reciclaje y residuos_19
+  - first:
+      213: -1469339426830906446
+    second: Iconos pixelados de reciclaje y residuos_20
+  - first:
+      213: -7942470501985995442
+    second: Iconos pixelados de reciclaje y residuos_21
+  - first:
+      213: -5346027726433451862
+    second: Iconos pixelados de reciclaje y residuos_22
+  - first:
+      213: 8067242041074203529
+    second: Iconos pixelados de reciclaje y residuos_23
+  - first:
+      213: 8045652758714046312
+    second: Iconos pixelados de reciclaje y residuos_24
+  - first:
+      213: 1320834431054405454
+    second: Iconos pixelados de reciclaje y residuos_25
+  - first:
+      213: -357975323722445327
+    second: Iconos pixelados de reciclaje y residuos_26
+  - first:
+      213: -3318549385368363414
+    second: Iconos pixelados de reciclaje y residuos_27
+  - first:
+      213: 4589209293261967047
+    second: Iconos pixelados de reciclaje y residuos_28
+  - first:
+      213: 4476751090342711416
+    second: Iconos pixelados de reciclaje y residuos_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Iconos pixelados de reciclaje y residuos_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 384
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90cac7067ef4a9850800000000000000
+      internalID: 6384503276925922313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iconos pixelados de reciclaje y residuos_1
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 512
+        width: 384
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e27fa9ee6d7a3be0800000000000000
+      internalID: -1496746010826804507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iconos pixelados de reciclaje y residuos_2
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 512
+        width: 384
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 153c33ae8c0016060800000000000000
+      internalID: 6944832963304735569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iconos pixelados de reciclaje y residuos_3
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 512
+        width: 384
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07bf0fc655084c710800000000000000
+      internalID: 1712634862695938928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iconos pixelados de reciclaje y residuos_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 384
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d55462e49f38dbe50800000000000000
+      internalID: 6826757716944766301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iconos pixelados de reciclaje y residuos_5
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 384
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16069ebeb41cadac0800000000000000
+      internalID: -3829536001300537247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iconos pixelados de reciclaje y residuos_6
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 384
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8a03dd5b09797f20800000000000000
+      internalID: 3420898481690315406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iconos pixelados de reciclaje y residuos_7
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 0
+        width: 384
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 972919ef12902aef0800000000000000
+      internalID: -98506200239205767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 3b17e04faa33b2f4190f8bfe3f68ca32
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Iconos pixelados de reciclaje y residuos_0: 6384503276925922313
+      Iconos pixelados de reciclaje y residuos_1: -1496746010826804507
+      Iconos pixelados de reciclaje y residuos_2: 6944832963304735569
+      Iconos pixelados de reciclaje y residuos_3: 1712634862695938928
+      Iconos pixelados de reciclaje y residuos_4: 6826757716944766301
+      Iconos pixelados de reciclaje y residuos_5: -3829536001300537247
+      Iconos pixelados de reciclaje y residuos_6: 3420898481690315406
+      Iconos pixelados de reciclaje y residuos_7: -98506200239205767
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

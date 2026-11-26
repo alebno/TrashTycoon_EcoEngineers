@@ -1,0 +1,513 @@
+fileFormatVersion: 2
+guid: 3e1506cfba4e4b44f80587625b7f6976
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2462338781586746645
+    second: Hoja de sprites de cintas transportadoras en pixel art (1)_0
+  - first:
+      213: -1651580430002108033
+    second: Hoja de sprites de cintas transportadoras en pixel art (1)_1
+  - first:
+      213: 934002465527075625
+    second: Hoja de sprites de cintas transportadoras en pixel art (1)_2
+  - first:
+      213: -1907502191213885986
+    second: Hoja de sprites de cintas transportadoras en pixel art (1)_3
+  - first:
+      213: 4233725785266076414
+    second: Hoja de sprites de cintas transportadoras en pixel art (1)_4
+  - first:
+      213: -5371021445816660573
+    second: Hoja de sprites de cintas transportadoras en pixel art (1)_5
+  - first:
+      213: -7721850195561738076
+    second: Hoja de sprites de cintas transportadoras en pixel art (1)_6
+  - first:
+      213: 6964066638684131250
+    second: Hoja de sprites de cintas transportadoras en pixel art (1)_7
+  - first:
+      213: -7577018968280930431
+    second: Hoja de sprites de cintas transportadoras en pixel art (1)_8
+  - first:
+      213: -4348993379360876182
+    second: Hoja de sprites de cintas transportadoras en pixel art (1)_9
+  - first:
+      213: -5131293723062795667
+    second: Hoja de sprites de cintas transportadoras en pixel art (1)_10
+  - first:
+      213: -8337082229305756342
+    second: Hoja de sprites de cintas transportadoras en pixel art (1)_11
+  - first:
+      213: 5020424296728655903
+    second: Hoja de sprites de cintas transportadoras en pixel art (1)_12
+  - first:
+      213: -1922388876507898714
+    second: Hoja de sprites de cintas transportadoras en pixel art (1)_13
+  - first:
+      213: -5756850167988784209
+    second: Hoja de sprites de cintas transportadoras en pixel art (1)_14
+  - first:
+      213: -7892444383523182285
+    second: Hoja de sprites de cintas transportadoras en pixel art (1)_15
+  - first:
+      213: 7769101993003816196
+    second: Hoja de sprites de cintas transportadoras en pixel art (1)_16
+  - first:
+      213: -8244683905504612379
+    second: Hoja de sprites de cintas transportadoras en pixel art (1)_17
+  - first:
+      213: 2950518552625534013
+    second: Hoja de sprites de cintas transportadoras en pixel art (1)_18
+  - first:
+      213: 1012482100164375108
+    second: Hoja de sprites de cintas transportadoras en pixel art (1)_19
+  - first:
+      213: -8758038897313225785
+    second: Hoja de sprites de cintas transportadoras en pixel art (1)_20
+  - first:
+      213: 7046496248901044577
+    second: Hoja de sprites de cintas transportadoras en pixel art (1)_21
+  - first:
+      213: -12810513615448080
+    second: Hoja de sprites de cintas transportadoras en pixel art (1)_22
+  - first:
+      213: 2072996867281872547
+    second: Hoja de sprites de cintas transportadoras en pixel art (1)_23
+  - first:
+      213: -1085561830138591134
+    second: Hoja de sprites de cintas transportadoras en pixel art (1)_24
+  - first:
+      213: 1102602801077916389
+    second: Hoja de sprites de cintas transportadoras en pixel art (1)_25
+  - first:
+      213: 2349808595819628746
+    second: Hoja de sprites de cintas transportadoras en pixel art (1)_26
+  - first:
+      213: -7884911081885431443
+    second: Hoja de sprites de cintas transportadoras en pixel art (1)_27
+  - first:
+      213: -3152439720391757277
+    second: Hoja de sprites de cintas transportadoras en pixel art (1)_28
+  - first:
+      213: 8766392120214674063
+    second: Hoja de sprites de cintas transportadoras en pixel art (1)_29
+  - first:
+      213: -7480447394118707865
+    second: Hoja de sprites de cintas transportadoras en pixel art (1)_30
+  - first:
+      213: -2333216195257244305
+    second: Hoja de sprites de cintas transportadoras en pixel art (1)_31
+  - first:
+      213: 3768691679818371197
+    second: Hoja de sprites de cintas transportadoras en pixel art (1)_32
+  - first:
+      213: -1108745333533976059
+    second: Hoja de sprites de cintas transportadoras en pixel art (1)_33
+  - first:
+      213: -4075119612781875437
+    second: Hoja de sprites de cintas transportadoras en pixel art (1)_34
+  - first:
+      213: 6032876352422705727
+    second: Hoja de sprites de cintas transportadoras en pixel art (1)_35
+  - first:
+      213: 3958473418906028698
+    second: Hoja de sprites de cintas transportadoras en pixel art (1)_36
+  - first:
+      213: -276718564432950449
+    second: Hoja de sprites de cintas transportadoras en pixel art (1)_37
+  - first:
+      213: 2122393677088967947
+    second: Hoja de sprites de cintas transportadoras en pixel art (1)_38
+  - first:
+      213: 5575694226482615210
+    second: Hoja de sprites de cintas transportadoras en pixel art (1)_39
+  - first:
+      213: -3121505077904656283
+    second: Hoja de sprites de cintas transportadoras en pixel art (1)_40
+  - first:
+      213: -847637164611677842
+    second: Hoja de sprites de cintas transportadoras en pixel art (1)_41
+  - first:
+      213: -7369195159227754878
+    second: Hoja de sprites de cintas transportadoras en pixel art (1)_42
+  - first:
+      213: -6641063198324806522
+    second: Hoja de sprites de cintas transportadoras en pixel art (1)_43
+  - first:
+      213: 6957700976731727239
+    second: Hoja de sprites de cintas transportadoras en pixel art (1)_44
+  - first:
+      213: -8176314535969037777
+    second: Hoja de sprites de cintas transportadoras en pixel art (1)_45
+  - first:
+      213: -5066590874967613411
+    second: Hoja de sprites de cintas transportadoras en pixel art (1)_46
+  - first:
+      213: 5856207523886757443
+    second: Hoja de sprites de cintas transportadoras en pixel art (1)_47
+  - first:
+      213: 8998649350615413365
+    second: Hoja de sprites de cintas transportadoras en pixel art (1)_48
+  - first:
+      213: -4376585850522546336
+    second: Hoja de sprites de cintas transportadoras en pixel art (1)_49
+  - first:
+      213: -7501817490916078725
+    second: Hoja de sprites de cintas transportadoras en pixel art (1)_50
+  - first:
+      213: -3442131513779125228
+    second: Hoja de sprites de cintas transportadoras en pixel art (1)_51
+  - first:
+      213: 8767428324750672874
+    second: Hoja de sprites de cintas transportadoras en pixel art (1)_52
+  - first:
+      213: -4919878565528079138
+    second: Hoja de sprites de cintas transportadoras en pixel art (1)_53
+  - first:
+      213: 9039755542947969740
+    second: Hoja de sprites de cintas transportadoras en pixel art (1)_54
+  - first:
+      213: 3360214000637837118
+    second: Hoja de sprites de cintas transportadoras en pixel art (1)_55
+  - first:
+      213: -8804101216066481121
+    second: Hoja de sprites de cintas transportadoras en pixel art (1)_56
+  - first:
+      213: -1457454166589852050
+    second: Hoja de sprites de cintas transportadoras en pixel art (1)_57
+  - first:
+      213: 8795636604890640619
+    second: Hoja de sprites de cintas transportadoras en pixel art (1)_58
+  - first:
+      213: -623373442921932916
+    second: Hoja de sprites de cintas transportadoras en pixel art (1)_59
+  - first:
+      213: 2095978327483526476
+    second: Hoja de sprites de cintas transportadoras en pixel art (1)_60
+  - first:
+      213: 8768961169490840481
+    second: Hoja de sprites de cintas transportadoras en pixel art (1)_61
+  - first:
+      213: 666986989167732647
+    second: Hoja de sprites de cintas transportadoras en pixel art (1)_62
+  - first:
+      213: -2531760589521703769
+    second: Hoja de sprites de cintas transportadoras en pixel art (1)_63
+  - first:
+      213: -670777373724443163
+    second: Hoja de sprites de cintas transportadoras en pixel art (1)_64
+  - first:
+      213: 6201120905844274680
+    second: Hoja de sprites de cintas transportadoras en pixel art (1)_65
+  - first:
+      213: -7621329801209347981
+    second: Hoja de sprites de cintas transportadoras en pixel art (1)_66
+  - first:
+      213: -8113634698322077887
+    second: Hoja de sprites de cintas transportadoras en pixel art (1)_67
+  - first:
+      213: -3041105689177341568
+    second: Hoja de sprites de cintas transportadoras en pixel art (1)_68
+  - first:
+      213: 521798927166604082
+    second: Hoja de sprites de cintas transportadoras en pixel art (1)_69
+  - first:
+      213: 6742487732187746421
+    second: Hoja de sprites de cintas transportadoras en pixel art (1)_70
+  - first:
+      213: -2173255927491384675
+    second: Hoja de sprites de cintas transportadoras en pixel art (1)_71
+  - first:
+      213: -7635726928000653589
+    second: Hoja de sprites de cintas transportadoras en pixel art (1)_72
+  - first:
+      213: -3824873072838972601
+    second: Hoja de sprites de cintas transportadoras en pixel art (1)_73
+  - first:
+      213: 2294455462247781038
+    second: Hoja de sprites de cintas transportadoras en pixel art (1)_74
+  - first:
+      213: 7054037223954878990
+    second: Hoja de sprites de cintas transportadoras en pixel art (1)_75
+  - first:
+      213: -5990033572708040607
+    second: Hoja de sprites de cintas transportadoras en pixel art (1)_76
+  - first:
+      213: 6785040169313376544
+    second: Hoja de sprites de cintas transportadoras en pixel art (1)_77
+  - first:
+      213: -4859987642988128490
+    second: Hoja de sprites de cintas transportadoras en pixel art (1)_78
+  - first:
+      213: -5917364525236429146
+    second: Hoja de sprites de cintas transportadoras en pixel art (1)_79
+  - first:
+      213: 1810611091103311672
+    second: Hoja de sprites de cintas transportadoras en pixel art (1)_80
+  - first:
+      213: -2596496407778412070
+    second: Hoja de sprites de cintas transportadoras en pixel art (1)_81
+  - first:
+      213: 3515470628363091581
+    second: Hoja de sprites de cintas transportadoras en pixel art (1)_82
+  - first:
+      213: -1501069607438133199
+    second: Hoja de sprites de cintas transportadoras en pixel art (1)_83
+  - first:
+      213: 2918760276093919837
+    second: Hoja de sprites de cintas transportadoras en pixel art (1)_84
+  - first:
+      213: 4479843123890300133
+    second: Hoja de sprites de cintas transportadoras en pixel art (1)_85
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: transp_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 362
+        width: 724
+        height: 362
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ce1f2af6f66ac34488bd5ce5ebdd3cc
+      internalID: 1532562751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: transp_1
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 362
+        width: 724
+        height: 362
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7810fbf51e10f2841aa9fa5393deb664
+      internalID: -1292603122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: transp_2
+      rect:
+        serializedVersion: 2
+        x: 1448
+        y: 362
+        width: 724
+        height: 362
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a298903405dc36147a651160bd3ee24f
+      internalID: 606596562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: transp_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 724
+        height: 362
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d867fa618d04eca418ef721b2af1e343
+      internalID: -752388306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: transp_4
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 0
+        width: 724
+        height: 362
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2556bc4b3cb10bd478c1679d2a3ba13a
+      internalID: -1703208440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: transp_5
+      rect:
+        serializedVersion: 2
+        x: 1448
+        y: 0
+        width: 724
+        height: 362
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 548540ec4083b5441a11d91ea21b7ac8
+      internalID: -399184182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 4c7bc70e99576ac449e3dd59f19a9105
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      transp_0: 1532562751
+      transp_1: -1292603122
+      transp_2: 606596562
+      transp_3: -752388306
+      transp_4: -1703208440
+      transp_5: -399184182
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

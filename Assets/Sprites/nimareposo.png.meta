@@ -127,10 +127,10 @@ TextureImporter:
       name: nimareposo_0
       rect:
         serializedVersion: 2
-        x: 73
-        y: 512
-        width: 439
-        height: 512
+        x: 100
+        y: 526
+        width: 364
+        height: 498
       alignment: 7
       pivot: {x: 0.5, y: 0}
       border: {x: 1, y: 0, z: 0, w: 0}
@@ -149,10 +149,10 @@ TextureImporter:
       name: nimareposo_1
       rect:
         serializedVersion: 2
-        x: 538
-        y: 511
-        width: 486
-        height: 513
+        x: 590
+        y: 524
+        width: 365
+        height: 500
       alignment: 7
       pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -171,10 +171,10 @@ TextureImporter:
       name: nimareposo_2
       rect:
         serializedVersion: 2
-        x: 1024
-        y: 512
-        width: 512
-        height: 512
+        x: 1083
+        y: 523
+        width: 373
+        height: 501
       alignment: 7
       pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -193,10 +193,10 @@ TextureImporter:
       name: nimareposo_3
       rect:
         serializedVersion: 2
-        x: 69
-        y: 29
-        width: 444
-        height: 484
+        x: 103
+        y: 42
+        width: 356
+        height: 471
       alignment: 7
       pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -215,10 +215,10 @@ TextureImporter:
       name: nimareposo_4
       rect:
         serializedVersion: 2
-        x: 533
-        y: 29
-        width: 491
-        height: 483
+        x: 594
+        y: 41
+        width: 360
+        height: 471
       alignment: 7
       pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -237,10 +237,10 @@ TextureImporter:
       name: nimareposo_5
       rect:
         serializedVersion: 2
-        x: 1026
-        y: 30
-        width: 510
-        height: 482
+        x: 1090
+        y: 42
+        width: 370
+        height: 461
       alignment: 7
       pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
